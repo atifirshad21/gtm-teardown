@@ -6,7 +6,7 @@ const notes = [
   [960, 55, C.blue, 'Paid ads', ['Meta · LinkedIn · Google', 'copy, offers, dates']],
   [40, 320, C.green, 'Conversion', ['demo or trial?', 'who takes the call?']],
   [990, 320, C.orange, 'SEO & content', ['cadence, real backlinks,', 'content vendors']],
-  [70, 585, C.purple, 'AI search', ['does ChatGPT', 'recommend them?']],
+  [70, 585, C.purple, 'AI search', ['crawler rules, llms.txt,', 'AI mentions (w/ tracker)']],
   [515, 600, C.teal, 'Hiring', ['SDR roles = outbound', 'is about to scale']],
   [960, 585, C.pink, 'Events & PR', ['conferences, partners,', 'who vouches for them']],
 ];

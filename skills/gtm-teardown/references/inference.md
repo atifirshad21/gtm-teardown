@@ -35,6 +35,10 @@ whenever you give a number.
   there is real data; describe intensity instead (number of ads, variants, how
   long they ran, how many are active).
 - Many variants of one ad, or a dynamic creative flag, means active testing.
+- Google Ads Transparency's domain search counts every advertiser whose ads
+  point at the domain. For booking, link-in-bio, storefront or form tools, most
+  of those are customers linking to pages hosted on the product's domain.
+  Search the advertiser's legal name and count only that verified advertiser.
 - An agency as "paid for by" means the ads are outsourced.
 - Ads with no tracking pixel on the site means conversions are tracked in-platform
   only (lead forms) or not at all, and visitors can't be retargeted.

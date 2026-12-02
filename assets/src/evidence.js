@@ -2,7 +2,7 @@ setup(1280, 440);
 highlighted(70, 80, 'Every claim is tagged', 60, C.yellow);
 const tags = [
   [80, C.greenInk, 'CONFIRMED', -4, ['Seen directly:', 'a DNS record, a live ad,', 'a job post.']],
-  [500, C.amberInk, 'INFERRED', 2, ['A strong pattern:', '3 domains bought the same', 'minute = one batch.']],
+  [500, C.amberInk, 'INFERRED', 2, ['A strong pattern:', '3 domains bought the same', 'day = one batch.']],
   [920, C.blueInk, 'HYPOTHESIS', -2, ['A plausible story:', 'why an ad campaign', 'stopped. Never sold as fact.']],
 ];
 tags.forEach(([x, col, label, rot, body]) => {

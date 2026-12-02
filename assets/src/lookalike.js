@@ -17,8 +17,8 @@ hand(660, 345, 'acme.com', 44, { anchor: 'middle' });
 // Reasoning column
 group('rotate(-1.5 1030 230)', () => {
   box(840, 170, 380, 130, { fill: '#ffffff', fillStyle: 'solid' });
-  hand(862, 212, 'All 3 registered on', 32);
-  hand(862, 250, '2025-09-08, minutes apart', 32);
+  hand(862, 212, 'All 3 registered the', 32);
+  hand(862, 250, 'same day: 2025-09-08', 32);
   hand(862, 285, '= one purchase wave', 32, { color: C.blueInk });
 });
 group('rotate(1 1030 420)', () => {

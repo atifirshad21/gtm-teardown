@@ -13,8 +13,10 @@ SEO data, job posts, social posts and company databases. You get back a report
 that says which channels they run, how hard, since when, aimed at whom, and
 where the gaps are. Every claim is tagged with how sure it is.
 
-A teardown like this normally takes an analyst a day or two of clicking through
-tools. This does the legwork in about 15 minutes and shows its receipts.
+In testing on a real SaaS company, a free-tools run (the three scripts, the
+Google, Meta and LinkedIn ad libraries, the pricing and jobs pages, a few web
+searches and a short report) took under 5 minutes. Runs that pull in paid data
+or write a longer report take longer.
 
 ## What it answers
 
@@ -38,8 +40,10 @@ tools. This does the legwork in about 15 minutes and shows its receipts.
 - **Is content working for them?** Sitemap sections, publishing cadence, signs
   of an outsourced content vendor, comparison pages, SEO authority and real vs
   spam backlinks.
-- **Do AI assistants mention them?** AI crawler rules, `llms.txt`, and (with the
-  right tools) citations in ChatGPT, Perplexity and Google AI answers.
+- **Are they ready for AI search?** Whether they block AI crawlers and publish
+  `llms.txt`. Checking whether ChatGPT, Perplexity and Google AI actually name
+  them needs an AI visibility tracker connected, or a few prompts you run
+  yourself.
 - **Where are they heading?** Open roles read as a roadmap: SDRs mean scaling
   outbound, a first AE means moving off founder-led sales, a content hire means
   betting on inbound.
@@ -132,9 +136,16 @@ investment) and it will weight the report toward what matters for that.
   - macOS: already installed
   - Debian / Ubuntu: `sudo apt install dnsutils whois`
   - Windows: run it inside WSL
-- **For the full teardown:** an AI agent with web search and a browser tool
-  (Claude Code has both). The browser is used to read public ad libraries and
-  walk the site's buyer path.
+- **For the full teardown:** an AI agent with web search **and a browser it can
+  drive**. The Meta, LinkedIn and Google ad libraries only load in a real
+  browser. Claude Code in a terminal has web search and page fetching but no
+  browser by default, so add one:
+  - the Claude in Chrome extension, or
+  - the Claude desktop app, which has a built-in browser, or
+  - a browser automation MCP server such as Playwright.
+
+  Without a browser the teardown still runs, but the paid ads section will be
+  thin.
 
 ### Optional data sources
 
@@ -144,10 +155,10 @@ will use them and go deeper:
 
 | Source | What it adds | Free fallback |
 |---|---|---|
-| Company data MCP (Crustdata, Crunchbase, Apollo, Clay...) | Headcount and follower trends, funding, founders, web traffic | Company site, YC page, LinkedIn, news search |
+| Company data MCP (Crustdata, Crunchbase, Apollo, Clay...) | Headcount and follower trends, funding, founders, web traffic, founders' LinkedIn posts (LinkedIn blocks logged-out reading) | Company site, YC page, news search |
 | Apify (Semrush and Ahrefs scraper actors) | Authority, keyword trends, real backlinks, AI citations | Sitemap and cadence from `site_stack.py` |
 | Your own Semrush / Ahrefs / Similarweb access | Same as above | Same as above |
-| Any AI visibility tracker | Whether ChatGPT, Perplexity and Google AI name them | Ask the assistants directly |
+| Any AI visibility tracker | Whether ChatGPT, Perplexity and Google AI name them | Run a few buyer-style prompts in those assistants yourself |
 
 Paid calls usually cost cents to a few dollars per company. The skill uses free
 sources first and tells you the rough cost before running paid ones.
@@ -237,7 +248,7 @@ A teardown is only useful if every claim holds up. The skill tags each one:
 
 
 - **Confirmed**: seen directly (a DNS record, a live ad, a job post)
-- **Inferred**: a strong pattern (five lookalikes registered the same minute
+- **Inferred**: a strong pattern (five lookalikes registered the same day
   with the same mail setup are one purchase)
 - **Hypothesis**: a plausible story (why an ad campaign stopped)
 

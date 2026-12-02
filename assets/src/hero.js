@@ -39,5 +39,5 @@ group('rotate(2 1010 280)', () => {
 });
 
 // Notes
-hand(90, 540, 'public data only · no logins · ~15 min', 28, { color: C.grey });
+hand(90, 540, 'public data only · no logins · ~5 min', 28, { color: C.grey });
 hand(1000, 548, 'every claim tagged', 26, { color: C.grey, anchor: 'middle' });

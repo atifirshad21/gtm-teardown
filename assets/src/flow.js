@@ -1,8 +1,8 @@
 setup(1280, 540);
 highlighted(70, 80, 'How a teardown runs', 60, C.yellow);
 const cols = [
-  [60, C.green, '1', 'Free recon', '~2 min', ['company basics', 'dns_recon.py', 'lookalike_sweep.py', 'site_stack.py'], 'no API keys needed'],
-  [475, C.blue, '2', 'Deep dive', '~10 min', ['ad libraries', 'SEO + AI search', 'founders on LinkedIn', 'job posts'], 'paid data optional'],
+  [60, C.green, '1', 'Free recon', 'seconds', ['company basics', 'dns_recon.py', 'lookalike_sweep.py', 'site_stack.py'], 'no API keys needed'],
+  [475, C.blue, '2', 'Deep dive', 'a few minutes', ['ad libraries', 'SEO + AI search', 'reviews + press', 'job posts'], 'paid data optional'],
   [890, C.pink, '3', 'The report', 'ready to share', ['channel map', 'dated timeline', 'ICP + motion', 'gaps to exploit'], 'one Markdown file'],
 ];
 cols.forEach(([x, col, n, title, time, items, note], i) => {
