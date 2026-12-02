@@ -1,0 +1,13 @@
+{
+  "name": "gtm-teardown",
+  "version": "1.0.0",
+  "description": "Reverse-engineer any company's go-to-market from public data: cold-email domains, tech stack, ads, SEO, AI search, hiring and more, in one evidence-tagged report.",
+  "author": {
+    "name": "Atif Irshad",
+    "url": "https://github.com/atifirshad21"
+  },
+  "homepage": "https://github.com/atifirshad21/gtm-teardown",
+  "repository": "https://github.com/atifirshad21/gtm-teardown",
+  "license": "MIT",
+  "keywords": ["gtm", "competitive-intelligence", "growth", "sales", "marketing", "osint"]
+}
