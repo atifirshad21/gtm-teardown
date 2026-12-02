@@ -1,5 +1,9 @@
 # GTM Teardown
 
+<p align="center">
+  <img src="assets/hero.png" alt="Hand-drawn sketch: type a competitor's domain into a browser, a magnifying glass, and a teardown report listing their cold email, LinkedIn ads, demo flow and gaps" width="100%">
+</p>
+
 **Find out how any company gets its customers, starting from nothing but its domain.**
 
 GTM Teardown is an AI agent skill (built for Claude Code) plus three small Python
@@ -9,16 +13,14 @@ SEO data, job posts, social posts and company databases. You get back a report
 that says which channels they run, how hard, since when, aimed at whom, and
 where the gaps are. Every claim is tagged with how sure it is.
 
-```
-> Tear down the GTM of acme.com
-
-Acme runs an outbound-led motion: 6 lookalike sending domains bought in two
-waves (Mar and Jul), LinkedIn ads running the same weeks, a founder-booked demo
-as the only CTA, and no ad pixels on the site, so none of that ad traffic can
-be retargeted...
-```
+A teardown like this normally takes an analyst a day or two of clicking through
+tools. This does the legwork in about 15 minutes and shows its receipts.
 
 ## What it answers
+
+<p align="center">
+  <img src="assets/finds.png" alt="Mind map: acme.com in the middle, surrounded by cold email, tech stack, paid ads, conversion, SEO and content, AI search, hiring, and events and PR" width="100%">
+</p>
 
 - **Are they cold emailing?** Finds lookalike domains (getacme.com, tryacme.io,
   acmehq.com) that receive mail and redirect to the main site, groups them into
@@ -43,6 +45,17 @@ be retargeted...
   betting on inbound.
 - **Where are the gaps?** The places good-fit buyers fall through, which is
   usually where your opening is.
+
+### The part that surprises people
+
+Most teams send cold email from lookalike domains so their main domain stays
+safe. Those domains are public, and so is when they were bought. That is enough
+to tell whether a competitor runs outbound, roughly how much, and when they
+scaled it.
+
+<p align="center">
+  <img src="assets/lookalike.png" alt="Sketch: getacme.com, tryacme.com and acmehq.io all receive mail and redirect to acme.com; registered the same day means one purchase wave; 3 domains times 2-3 inboxes times 25-40 emails a day is about 150-360 cold emails a day" width="100%">
+</p>
 
 ## Quick start
 
@@ -194,6 +207,10 @@ opportunities, and what couldn't be verified.
 
 ## How it works
 
+<p align="center">
+  <img src="assets/flow.png" alt="Three steps: free recon with the three scripts, a deep dive into ad libraries, SEO, AI search, LinkedIn and job posts, then a shareable report with a channel map, timeline, ICP and gaps" width="100%">
+</p>
+
 The skill runs eleven phases. The first three are free and fast and shape
 everything after; the rest can run in parallel.
 
@@ -213,6 +230,11 @@ everything after; the rest can run in parallel.
 ### Evidence rules
 
 A teardown is only useful if every claim holds up. The skill tags each one:
+
+<p align="center">
+  <img src="assets/evidence.png" alt="Three stamps: Confirmed, Inferred and Hypothesis" width="100%">
+</p>
+
 
 - **Confirmed**: seen directly (a DNS record, a live ad, a job post)
 - **Inferred**: a strong pattern (five lookalikes registered the same minute
@@ -234,6 +256,7 @@ them. Use the output for research, not to harass or impersonate anyone.
 
 ```
 .claude-plugin/              plugin and marketplace manifests
+assets/                      README drawings (src/ has the rough.js sources)
 skills/gtm-teardown/
   SKILL.md                   the workflow the agent follows
   scripts/
